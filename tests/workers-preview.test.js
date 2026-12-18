@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import worker from '../workers/buildflow.js';
+const config = JSON.parse(fs.readFileSync(new URL('../wrangler.jsonc', import.meta.url)));
+const request = (path, method='GET') => new Request('https://buildflow.example.invalid'+path, {method});
+const env={ASSETS:{fetch: async (req)=>new Response(new URL(req.url).pathname)}};
+test('Wrangler config includes preview isolation and built assets',()=>{assert.equal(config.name,'buildflow');assert.equal(config.assets.directory,'./dist');assert.equal(config.assets.not_found_handling,'single-page-application');assert.equal(config.previews.vars.PAYPAL_MODE,'sandbox');assert.ok(config.assets.run_worker_first.includes('/api/*'));});
+test('static requests use assets binding',async()=>assert.equal(await (await worker.fetch(request('/dashboard'),env)).text(),'/dashboard'));
+test('non-migrated checkout fails closed, not SPA',async()=>{const res=await worker.fetch(request('/api/checkout','POST'),env);assert.equal(res.status,503);assert.equal((await res.json()).checkoutEnabled,false)});
+test('readiness uses restricted handler',async()=>{const get=await worker.fetch(request('/api/paypal/readiness'),env);assert.equal(get.status,405);const post=await worker.fetch(request('/api/paypal/readiness','POST'),env);assert.equal(post.status,404);});
