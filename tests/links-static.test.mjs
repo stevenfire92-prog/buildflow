@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile,readdir} from 'node:fs/promises';
+const root = new URL('../',import.meta.url);
+const get = p => readFile(new URL(p,root),'utf8');
+const production='https://product-sefirelinks.my-account-cf3.workers.dev';
+test('build contains only three static assets',async()=>assert.deepEqual((await readdir(new URL('dist/',root))).sort(),['index.html','robots.txt','sitemap.xml']));
+test('static directory self origin is correct, no runtime provider scripts',async()=>{const h=await get('dist/index.html');assert.equal((h.match(/<a\s+href=/gi)||[]).length,108);assert.ok(h.includes('href="'+production+'"'));assert.ok(h.includes('content="'+production+'"'));assert.ok(!h.includes('se-fire-links.vercel.app'));assert.ok(!/<script\b|base44|stripe/i.test(h));});
+test('SEO self URLs point to production',async()=>{for(const p of ['dist/robots.txt','dist/sitemap.xml']){const f=await get(p);assert.ok(f.includes(production));assert.ok(!f.includes('se-fire-links.vercel.app'));}});
+test('no npm dependencies or provider configuration required for build',async()=>{const p=JSON.parse(await get('package.json'));assert.deepEqual(Object.keys(p.dependencies??{}),[]);assert.deepEqual(Object.keys(p.devDependencies??{}),[]);const l=JSON.parse(await get('package-lock.json'));assert.deepEqual(Object.keys(l.packages),['']);const w=JSON.parse(await get('wrangler.jsonc'));assert.equal(w.name,'product-sefirelinks');assert.equal(w.assets.directory,'./dist');assert.deepEqual(w.previews,{});});

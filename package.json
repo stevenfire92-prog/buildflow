@@ -1,30 +1,9 @@
 {
-  "name": "sefire-music-build",
+  "name": "se-fire-links",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "canvas-confetti": "^1.9.4",
-    "framer-motion": "^14.6.0",
-    "lucide-react": "^1.61.0",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.4",
-    "sonner": "^2.0.8",
-    "stripe": "^23.0.1"
-  },
-  "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-    "@vitejs/plugin-react": "^6.1.2",
-    "tailwindcss": "^4.3.3",
-    "vite": "^8.3.5"
+    "build": "node scripts/build-links.mjs",
+    "test": "node --test tests/links-static.test.mjs"
   }
 }

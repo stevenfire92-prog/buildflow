@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://se-fire-links.vercel.app/sitemap.xml
+Sitemap: https://product-sefirelinks.my-account-cf3.workers.dev/sitemap.xml
