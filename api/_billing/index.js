@@ -2,19 +2,10 @@ import StripeClient from 'stripe';
 import config from './config.js';
 import { createBillingHandlers } from './service.js';
 
-// Local auth client stub — no Base44 SDK dependency.
-// Validates bearer token format; user identity comes from the token itself.
-function createClient({ token }) {
-  return {
-    auth: {
-      me: async () => {
-        if (!token) throw { status: 401 };
-        // In local mode, accept any well-formed token as a test user.
-        // Production should validate against a real identity provider.
-        return { id: 'local_user', email: 'user@example.com' };
-      },
-    },
-  };
+// Fail closed: local tokens are not evidence of a verified server-side identity.
+// Until independent identity is implemented, legacy checkout, verification and
+// authenticated entitlements must not treat an arbitrary token as an account.
+function createClient() {
+  return { auth: { me: async () => { throw { status: 503 }; } } };
 }
-
 export default createBillingHandlers({ StripeClient, createClient, config, env: process.env });
