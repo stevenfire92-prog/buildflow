@@ -1,0 +1,186 @@
+[
+  {
+    "path": "/destinations/music/spotify/",
+    "category": "music",
+    "title": "Spotify",
+    "description": "Dark, cinematic hip-hop that hits different. Press play and turn it up.",
+    "provider": "Spotify",
+    "original_url": "https://open.spotify.com/artist/0pvxsVN3Cj3MochJhfROvm"
+  },
+  {
+    "path": "/destinations/music/spotify-artist/",
+    "category": "music",
+    "title": "Spotify Artist Page",
+    "description": "More Se Fire on Spotify. Same fire, different angle — dive in.",
+    "provider": "Spotify",
+    "original_url": "https://open.spotify.com/artist/1KCzC8gWxNqUZWbmEJfD0L"
+  },
+  {
+    "path": "/destinations/music/spotify-artist-2/",
+    "category": "music",
+    "title": "Spotify Artist Page 2",
+    "description": "Another chapter of the Se Fire sound. Hit play and ride the wave.",
+    "provider": "Spotify",
+    "original_url": "https://open.spotify.com/artist/7gE22OSYwN7IGVmlUmAcYD"
+  },
+  {
+    "path": "/destinations/music/spotify-artist-3/",
+    "category": "music",
+    "title": "Spotify Artist Page 3",
+    "description": "Fresh Se Fire drops on Spotify. Your playlist just got dangerous.",
+    "provider": "Spotify",
+    "original_url": "https://open.spotify.com/artist/4XHc972hCEvyLYe051sVDr"
+  },
+  {
+    "path": "/destinations/music/apple-music-steven-thomas-turcott/",
+    "category": "music",
+    "title": "Apple Music — Steven Thomas Turcott",
+    "description": "The full catalog on Apple Music. Crank it.",
+    "provider": "Apple Music",
+    "original_url": "https://music.apple.com/ca/artist/steven-thomas-turcott/1729066564"
+  },
+  {
+    "path": "/destinations/music/apple-music-steven-turcott/",
+    "category": "music",
+    "title": "Apple Music — Steven Turcott",
+    "description": "Se Fire on Apple Music. Lossless fire for your ears.",
+    "provider": "Apple Music",
+    "original_url": "https://music.apple.com/ca/artist/steven-turcott/1727817453"
+  },
+  {
+    "path": "/destinations/music/apple-music-se-fire/",
+    "category": "music",
+    "title": "Apple Music — Se Fire",
+    "description": "The Se Fire experience on Apple Music. Press play, feel everything.",
+    "provider": "Apple Music",
+    "original_url": "https://music.apple.com/ca/artist/se-fire/1733403625"
+  },
+  {
+    "path": "/destinations/music/apple-music-se-fire-2/",
+    "category": "music",
+    "title": "Apple Music — Se Fire (2)",
+    "description": "More Se Fire, Apple Music edition. Deep cuts and heavy hitters.",
+    "provider": "Apple Music",
+    "original_url": "https://music.apple.com/ca/artist/se-fire/1727717587"
+  },
+  {
+    "path": "/destinations/music/soundcloud/",
+    "category": "music",
+    "title": "SoundCloud",
+    "description": "Raw Se Fire on SoundCloud. Underground energy, no filter.",
+    "provider": "SoundCloud",
+    "original_url": "https://on.soundcloud.com/nvLoq8RUuO1CK8OpJA"
+  },
+  {
+    "path": "/destinations/music/amazon-music/",
+    "category": "music",
+    "title": "Amazon Music",
+    "description": "Se Fire on Amazon Music. Ask Alexa to turn it up.",
+    "provider": "Amazon Music",
+    "original_url": "https://music.amazon.ca/artists/B0CTF8K3GL"
+  },
+  {
+    "path": "/destinations/books/author/",
+    "category": "books",
+    "title": "Author Page — All Books",
+    "description": "Enter the mind of Steven Thomas Turcott. Every book, one page — start your descent.",
+    "provider": "Amazon",
+    "original_url": "https://www.amazon.com/stores/author/B0G3PZGVKY"
+  },
+  {
+    "path": "/destinations/books/shadow-path-1/",
+    "category": "books",
+    "title": "Shadow Path Book 1: The Burning City",
+    "description": "The city burns and the path begins. Dark fantasy that grabs you by the throat.",
+    "provider": "Amazon",
+    "original_url": "https://www.amazon.ca/dp/B0H132QN3M"
+  },
+  {
+    "path": "/destinations/books/shadow-path-2/",
+    "category": "books",
+    "title": "Shadow Path Book 2: Forest Of Whispers",
+    "description": "The forest whispers secrets. The path gets darker from here.",
+    "provider": "Amazon",
+    "original_url": "https://a.co/d/09GpOZYh"
+  },
+  {
+    "path": "/destinations/books/shadow-path-3/",
+    "category": "books",
+    "title": "Shadow Path Book 3: The Fallen Knight",
+    "description": "A fallen knight. A broken oath. Redemption comes at a brutal price.",
+    "provider": "Amazon",
+    "original_url": "https://a.co/d/00thTTwC"
+  },
+  {
+    "path": "/destinations/books/shadow-path-4/",
+    "category": "books",
+    "title": "Shadow Path Book 4: The Dragons Trial",
+    "description": "Face the dragon or die trying. The trial separates legends from corpses.",
+    "provider": "Amazon",
+    "original_url": "https://a.co/d/08WdzPsD"
+  },
+  {
+    "path": "/destinations/books/shadow-path-5/",
+    "category": "books",
+    "title": "Shadow Path Book 5: The Shadow King",
+    "description": "He's coming for the throne. Nobody's safe.",
+    "provider": "Amazon",
+    "original_url": "https://a.co/d/03UYqT2t"
+  },
+  {
+    "path": "/destinations/books/shadow-path-6/",
+    "category": "books",
+    "title": "Shadow Path Book 6: Reign of the Shadow King",
+    "description": "Darkness reigns. The land holds its breath — and the resistance ignites.",
+    "provider": "Amazon",
+    "original_url": "https://a.co/d/02FeWZEI"
+  },
+  {
+    "path": "/destinations/books/shadow-path-7/",
+    "category": "books",
+    "title": "Shadow Path Book 7: The Last Shadow Rises",
+    "description": "One last shadow stands against the dark. Everything hinges on this fight.",
+    "provider": "Amazon",
+    "original_url": "https://a.co/d/000NN1Mw"
+  },
+  {
+    "path": "/destinations/books/shadow-path-8/",
+    "category": "books",
+    "title": "Shadow Path Book 8: Collapse Or Rebirth",
+    "description": "Collapse or rebirth — there's no middle ground. The ashes decide.",
+    "provider": "Amazon",
+    "original_url": "https://a.co/d/06UqTnsk"
+  },
+  {
+    "path": "/destinations/books/shadow-path-9/",
+    "category": "books",
+    "title": "Shadow Path Book 9: Echoes Of The First Flame",
+    "description": "The first flame echoes one last time. The final reckoning is here.",
+    "provider": "Amazon",
+    "original_url": "https://www.amazon.ca/dp/B0GY242TF7"
+  },
+  {
+    "path": "/destinations/books/audio-engineering-1/",
+    "category": "books",
+    "title": "Audio Engineering Made Easy Book 1: From your first Clean Mix to Professional Studio Sound",
+    "description": "From your first clean mix to studio-grade sound. Your ears will never be the same.",
+    "provider": "Amazon",
+    "original_url": "https://a.co/d/0dxMsREn"
+  },
+  {
+    "path": "/destinations/books/audio-engineering-2/",
+    "category": "books",
+    "title": "Audio Engineering Made Easy Book 2: Advanced Mixing And Signal Control",
+    "description": "Advanced mixing and signal control. Take your sound from good to untouchable.",
+    "provider": "Amazon",
+    "original_url": "https://a.co/d/01YErihD"
+  },
+  {
+    "path": "/destinations/books/audio-engineering-3/",
+    "category": "books",
+    "title": "Audio Engineering Made Easy Book 3: Clean Vocals Fast (Studio One Quick Guide)",
+    "description": "Learn practical vocal recording, editing and mixing techniques for clean, polished vocals in Studio One.",
+    "provider": "Amazon",
+    "original_url": "https://www.amazon.ca/dp/B0GX34W8NP"
+  }
+]
